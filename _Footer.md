@@ -1,1 +1,1 @@
-Official Supports site: [www.MaxLander.com](http://www.MaxLander.com)
+Official Supports site: [www.MaxLander.net](http://www.MaxLander.net)
